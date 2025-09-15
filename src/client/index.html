@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, width=device-width, height=device-height, user-scalable=0"
+    />
+    <title>WordEmoji</title>
+  </head>
+  <body class="app">
+    <div class="content">
+      <header class="header">
+        <button class="icon-button tile-btn" id="btn-help" aria-label="Help">❓</button>
+        <div class="logo" aria-label="WordMuji">
+          <div class="logo-row">
+            <span class="logo-tile c-red">W</span>
+            <span class="logo-tile c-blue">O</span>
+            <span class="logo-tile c-green">R</span>
+            <span class="logo-tile c-yellow">D</span>
+          </div>
+          <div class="logo-row">
+            <span class="logo-tile c-purple">M</span>
+            <span class="logo-tile c-magenta">U</span>
+            <span class="logo-tile c-pink">J</span>
+            <span class="logo-tile c-teal">I</span>
+          </div>
+        </div>
+        <button class="icon-button tile-btn" id="btn-stats" aria-label="Stats">📊</button>
+      </header>
+
+      <div class="progress-card">
+        <div class="progress-head">
+          <span id="progress-left">Puzzle 1 of 10</span>
+          <span id="progress-right">0/10 completed</span>
+        </div>
+        <div class="progress" id="progress"></div>
+      </div>
+      <div class="hint" id="hint">❓❓❓</div>
+
+      <div class="message" id="message"></div>
+      <div class="board" id="board"></div>
+      <div class="keyboard" id="keyboard"></div>
+    </div>
+
+    <div class="modal-overlay hidden" id="modal-overlay">
+      <div class="modal" id="modal-help">
+        <h2>How to Play</h2>
+        <p>Guess the word in 5 tries. Tiles show correctness.</p>
+        <p>Each puzzle has a 3-emoji hint.</p>
+        <button class="primary" id="close-help">Close</button>
+      </div>
+      <div class="modal" id="modal-stats">
+        <h2>Stats</h2>
+        <div class="stats" id="stats"></div>
+        <button class="primary" id="close-stats">Close</button>
+      </div>
+      <div class="modal" id="modal-complete">
+        <h2>Daily Complete</h2>
+        <div id="complete-summary"></div>
+        <div class="actions">
+          <button class="primary" id="btn-view-stats">View Stats</button>
+          <button class="secondary" id="btn-share">Share</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="confetti" id="confetti"></div>
+    <script type="module" src="main.ts" defer></script>
+  </body>
+</html>
